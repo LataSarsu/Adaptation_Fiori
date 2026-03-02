@@ -1,0 +1,37 @@
+{
+  "fileName": "id_1772187720307_327_addXML",
+  "fileType": "change",
+  "changeType": "addXML",
+  "moduleName": "customer/app/variant/changes/fragments/custom.fragment.xml",
+  "reference": "customer.app.variant",
+  "packageName": "$TMP",
+  "content": {
+    "targetAggregation": "columns",
+    "index": 9,
+    "fragmentPath": "fragments/custom.fragment.xml"
+  },
+  "selector": {
+    "id": "cus.sd.sofulfil.analyzes1::sap.suite.ui.generic.template.AnalyticalListPage.view.AnalyticalListPage::C_SlsDocFlfmtIssue--analyticalTable",
+    "idIsLocal": false
+  },
+  "layer": "CUSTOMER_BASE",
+  "texts": {},
+  "namespace": "apps/cus.sd.sofulfil.analyzes1/adapt/customer.app.variant/changes/",
+  "projectId": "customer.app.variant",
+  "creation": "2026-02-27T10:22:07.007Z",
+  "originalLanguage": "EN",
+  "support": {
+    "generator": "@sap-ux/control-property-editor",
+    "service": "",
+    "user": "",
+    "sapui5Version": "1.108.39",
+    "sourceChangeFileName": "",
+    "compositeCommand": "",
+    "command": "addXML"
+  },
+  "oDataInformation": {},
+  "dependentSelector": {},
+  "jsOnly": false,
+  "variantReference": "",
+  "appDescriptorChange": false
+}

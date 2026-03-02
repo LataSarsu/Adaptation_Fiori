@@ -1,0 +1,33 @@
+{
+  "fileName": "id_1772441309435_266_hideControl",
+  "fileType": "change",
+  "changeType": "hideControl",
+  "moduleName": "",
+  "reference": "customer.app.variant",
+  "packageName": "$TMP",
+  "content": {},
+  "selector": {
+    "id": "cus.sd.sofulfil.analyzes1::sap.suite.ui.generic.template.AnalyticalListPage.view.AnalyticalListPage::C_SlsDocFlfmtIssue--customer.app.variant.whatevs",
+    "idIsLocal": false
+  },
+  "layer": "CUSTOMER_BASE",
+  "texts": {},
+  "namespace": "apps/cus.sd.sofulfil.analyzes1/adapt/customer.app.variant/changes/",
+  "projectId": "customer.app.variant",
+  "creation": "2026-03-02T08:48:32.076Z",
+  "originalLanguage": "EN",
+  "support": {
+    "generator": "@sap-ux/control-property-editor",
+    "service": "",
+    "user": "",
+    "sapui5Version": "1.108.39",
+    "sourceChangeFileName": "",
+    "compositeCommand": "id_1772441309435_267_composite",
+    "command": "remove"
+  },
+  "oDataInformation": {},
+  "dependentSelector": {},
+  "jsOnly": false,
+  "variantReference": "",
+  "appDescriptorChange": false
+}

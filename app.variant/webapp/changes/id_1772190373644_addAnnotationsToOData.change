@@ -1,0 +1,26 @@
+{
+  "fileName": "id_1772190373644_addAnnotationsToOData",
+  "namespace": "apps/cus.sd.sofulfil.analyzes1/appVariants/customer.app.variant/changes",
+  "layer": "CUSTOMER_BASE",
+  "fileType": "change",
+  "creation": "2026-02-27T11:06:13.644Z",
+  "packageName": "$TMP",
+  "reference": "customer.app.variant",
+  "support": {
+    "generator": "@sap-ux/adp-tooling"
+  },
+  "changeType": "appdescr_app_addAnnotationsToOData",
+  "content": {
+    "dataSourceId": "mainService",
+    "annotations": [
+      "customer.annotation.annotation"
+    ],
+    "annotationsInsertPosition": "END",
+    "dataSource": {
+      "customer.annotation.annotation": {
+        "uri": "annotations/annotation.xml",
+        "type": "ODataAnnotation"
+      }
+    }
+  }
+}

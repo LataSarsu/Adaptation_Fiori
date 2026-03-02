@@ -1,0 +1,23 @@
+{
+  "changeType": "codeExt",
+  "reference": "customer.app.variant",
+  "namespace": "apps/customer.app.variant/changes/",
+  "projectId": "customer.app.variant",
+  "moduleName": "customer/app/variant/changes/coding/contExt",
+  "support": {
+    "generator": "@sap-ux/control-property-editor",
+    "sapui5Version": "1.108.39"
+  },
+  "originalLanguage": "EN",
+  "layer": "CUSTOMER_BASE",
+  "fileType": "change",
+  "fileName": "id_1772435591294_320_codeExt",
+  "content": {
+    "codeRef": "coding/contExt.js"
+  },
+  "texts": {},
+  "selector": {
+    "controllerName": "sap.suite.ui.generic.template.AnalyticalListPage.view.AnalyticalListPage"
+  },
+  "creation": "2026-03-02T08:33:25.873Z"
+}

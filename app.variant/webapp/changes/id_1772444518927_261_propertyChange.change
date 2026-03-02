@@ -1,0 +1,37 @@
+{
+  "fileName": "id_1772444518927_261_propertyChange",
+  "fileType": "change",
+  "changeType": "propertyChange",
+  "moduleName": "",
+  "reference": "customer.app.variant",
+  "packageName": "$TMP",
+  "content": {
+    "property": "width",
+    "newValue": "200px"
+  },
+  "selector": {
+    "id": "cus.sd.sofulfil.analyzes1::sap.suite.ui.generic.template.AnalyticalListPage.view.AnalyticalListPage::C_SlsDocFlfmtIssue--customer.app.variant.column-fd0e21de",
+    "type": "sap.ui.table.AnalyticalColumn",
+    "idIsLocal": false
+  },
+  "layer": "CUSTOMER_BASE",
+  "texts": {},
+  "namespace": "apps/cus.sd.sofulfil.analyzes1/adapt/customer.app.variant/changes/",
+  "projectId": "customer.app.variant",
+  "creation": "2026-03-02T09:42:01.418Z",
+  "originalLanguage": "EN",
+  "support": {
+    "generator": "@sap-ux/control-property-editor",
+    "service": "",
+    "user": "",
+    "sapui5Version": "1.108.39",
+    "sourceChangeFileName": "",
+    "compositeCommand": "",
+    "command": "property"
+  },
+  "oDataInformation": {},
+  "dependentSelector": {},
+  "jsOnly": false,
+  "variantReference": "",
+  "appDescriptorChange": false
+}

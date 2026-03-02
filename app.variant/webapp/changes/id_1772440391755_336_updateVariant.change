@@ -1,0 +1,300 @@
+{
+  "fileName": "id_1772440391755_336_updateVariant",
+  "fileType": "change",
+  "changeType": "updateVariant",
+  "moduleName": "",
+  "reference": "customer.app.variant",
+  "packageName": "",
+  "content": {
+    "variantContent": {
+      "columns": {
+        "columnsItems": [
+          {
+            "columnKey": "column-fd0e21de",
+            "index": 0
+          },
+          {
+            "columnKey": "DueDays",
+            "index": 1
+          },
+          {
+            "columnKey": "SoldToParty",
+            "index": 2
+          },
+          {
+            "columnKey": "TotalNetAmount",
+            "index": 3
+          },
+          {
+            "columnKey": "RequestedDeliveryDate",
+            "index": 4
+          },
+          {
+            "columnKey": "Issue",
+            "index": 5
+          },
+          {
+            "columnKey": "SalesDocument",
+            "index": 6
+          },
+          {
+            "columnKey": "NmbrOfAllIssues",
+            "index": 7
+          },
+          {
+            "columnKey": "NmbrOfItemsInOrder",
+            "index": 8
+          },
+          {
+            "columnKey": "SalesDocApprovalStatus",
+            "index": 9
+          },
+          {
+            "columnKey": "HeaderBillingBlockReason",
+            "index": 10
+          },
+          {
+            "columnKey": "BillingDocument",
+            "index": 11
+          },
+          {
+            "columnKey": "HeaderBillgIncompletionStatus",
+            "index": 12
+          },
+          {
+            "columnKey": "OvrlItmBillingIncompletionSts",
+            "index": 13
+          },
+          {
+            "columnKey": "CreatedByUser",
+            "index": 14
+          },
+          {
+            "columnKey": "CreditSegment",
+            "index": 15
+          },
+          {
+            "columnKey": "CustomerClassification",
+            "index": 16
+          },
+          {
+            "columnKey": "CustomerProject",
+            "index": 17
+          },
+          {
+            "columnKey": "PurchaseOrderByCustomer",
+            "index": 18
+          },
+          {
+            "columnKey": "OverallDangerousGoodsStatus",
+            "index": 19
+          },
+          {
+            "columnKey": "DeliveryBlockReason",
+            "index": 20
+          },
+          {
+            "columnKey": "HeaderDelivIncompletionStatus",
+            "index": 21
+          },
+          {
+            "columnKey": "OvrlItmDelivIncompletionSts",
+            "index": 22
+          },
+          {
+            "columnKey": "DistributionChannel",
+            "index": 23
+          },
+          {
+            "columnKey": "OrganizationDivision",
+            "index": 24
+          },
+          {
+            "columnKey": "TransactionCurrency",
+            "index": 25
+          },
+          {
+            "columnKey": "SalesDocumentDate",
+            "index": 26
+          },
+          {
+            "columnKey": "DueDateStatus",
+            "index": 27
+          },
+          {
+            "columnKey": "OverallTrdCmplncEmbargoSts",
+            "index": 28
+          },
+          {
+            "columnKey": "ResponsibleEmployee",
+            "index": 29
+          },
+          {
+            "columnKey": "DueHorizonDurationInDays",
+            "index": 30
+          },
+          {
+            "columnKey": "HdrGeneralIncompletionStatus",
+            "index": 31
+          },
+          {
+            "columnKey": "OvrlItmGeneralIncompletionSts",
+            "index": 32
+          },
+          {
+            "columnKey": "IssueCategory",
+            "index": 33
+          },
+          {
+            "columnKey": "NmbrOfIssuesInDelivery",
+            "index": 34
+          },
+          {
+            "columnKey": "NmbrOfIssuesInInvoice",
+            "index": 35
+          },
+          {
+            "columnKey": "NmbrOfIssuesInOrder",
+            "index": 36
+          },
+          {
+            "columnKey": "NmbrOfIssuesInSupply",
+            "index": 37
+          },
+          {
+            "columnKey": "LastChangedByUser",
+            "index": 38
+          },
+          {
+            "columnKey": "OvrlTrdCmplncLegalCtrlChkSts",
+            "index": 39
+          },
+          {
+            "columnKey": "ManufacturingOrder",
+            "index": 40
+          },
+          {
+            "columnKey": "TotalNetAmountInStatisticsCrcy",
+            "index": 41
+          },
+          {
+            "columnKey": "DeliveryDocument",
+            "index": 42
+          },
+          {
+            "columnKey": "PayerParty",
+            "index": 43
+          },
+          {
+            "columnKey": "PaytAuthsnCreditCheckSts",
+            "index": 44
+          },
+          {
+            "columnKey": "IsPotentialFutureIssue",
+            "index": 45
+          },
+          {
+            "columnKey": "OverallPricingIncompletionSts",
+            "index": 46
+          },
+          {
+            "columnKey": "OverallChmlCmplncStatus",
+            "index": 47
+          },
+          {
+            "columnKey": "PurchasingDocument",
+            "index": 48
+          },
+          {
+            "columnKey": "OverallPurchaseConfStatus",
+            "index": 49
+          },
+          {
+            "columnKey": "OverallSafetyDataSheetStatus",
+            "index": 50
+          },
+          {
+            "columnKey": "SalesDocumentType",
+            "index": 51
+          },
+          {
+            "columnKey": "SalesGroup",
+            "index": 52
+          },
+          {
+            "columnKey": "SalesOffice",
+            "index": 53
+          },
+          {
+            "columnKey": "SalesOrganization",
+            "index": 54
+          },
+          {
+            "columnKey": "OvrlTrdCmplncSnctndListChkSts",
+            "index": 55
+          },
+          {
+            "columnKey": "SDDocumentCategory",
+            "index": 56
+          },
+          {
+            "columnKey": "ShipToParty",
+            "index": 57
+          },
+          {
+            "columnKey": "ShipToPartyFullName",
+            "index": 58
+          },
+          {
+            "columnKey": "ShipToPartyIsOneTimeAccount",
+            "index": 59
+          },
+          {
+            "columnKey": "SoldToPartyFullName",
+            "index": 60
+          },
+          {
+            "columnKey": "SoldToPartyIsOneTimeAccount",
+            "index": 61
+          },
+          {
+            "columnKey": "BusinessSolutionOrder",
+            "index": 62
+          },
+          {
+            "columnKey": "StatisticsCurrency",
+            "index": 63
+          },
+          {
+            "columnKey": "ReqdDelivDateYearWeek",
+            "index": 64
+          }
+        ]
+      }
+    }
+  },
+  "selector": {
+    "persistencyKey": "tablePersistencyKey",
+    "variantId": "*standard*"
+  },
+  "layer": "CUSTOMER_BASE",
+  "texts": {},
+  "namespace": "apps/customer.app.variant/changes/",
+  "projectId": "customer.app.variant",
+  "creation": "2026-03-02T08:33:25.572Z",
+  "originalLanguage": "EN",
+  "support": {
+    "generator": "@sap-ux/control-property-editor",
+    "service": "",
+    "user": "",
+    "sapui5Version": "1.108.39",
+    "sourceChangeFileName": "",
+    "compositeCommand": "",
+    "command": ""
+  },
+  "oDataInformation": {},
+  "dependentSelector": {},
+  "jsOnly": false,
+  "variantReference": "",
+  "appDescriptorChange": false
+}

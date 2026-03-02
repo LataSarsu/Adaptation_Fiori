@@ -1,0 +1,15 @@
+<!-- Use stable and unique IDs!-->
+<core:FragmentDefinition
+    xmlns:core='sap.ui.core'
+    xmlns='sap.m'
+>
+    <!-- viewName: sap.suite.ui.generic.template.AnalyticalListPage.view.AnalyticalListPage -->
+    <!-- controlType: sap.m.FlexBox -->
+    <!-- targetAggregation: items -->
+    <!-- add your xml here -->
+    <Button
+        id="whatevs"
+        text="Whatever"
+        press="cus.sd.sofulfil.analyzes1.appVariants.customer.app.variant.changes.coding.contExt.onPressWhatevs"
+    />
+</core:FragmentDefinition>
